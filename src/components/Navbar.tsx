@@ -26,11 +26,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenImageGuide }) => {
   }, []);
 
   const navLinks = [
-    { name: 'Overview', href: '#kzn-spotlight' },
-    { name: '3D Globe', href: '#interactive-globe-gallery' },
-    { name: 'Art Exhibition', href: '#art-exhibition' },
-    { name: 'Projects', href: '#projects-gallery' },
-    { name: 'Engine', href: '#scroll-scrub' },
+    { name: 'Introduction', href: '#about-introduction' },
+    { name: 'BrokeBoy_RichMind', href: '#brand-designs' },
+    { name: 'Art Gallery', href: '#art-exhibition' },
     { name: 'Stack', href: '#skills-matrix' },
     { name: 'Experience', href: '#experience' },
     { name: 'Playground', href: '#playground' },
@@ -65,10 +63,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenImageGuide }) => {
             </div>
             <div className="flex flex-col">
               <span className="font-bold text-white tracking-tight text-sm sm:text-base flex items-center gap-2 font-heading uppercase">
-                NDUMISO SHOBA <span className="text-zinc-500 font-mono text-xs">/ KZN 2026 WINNER</span>
+                NDUMISO SHOBA <span className="text-amber-400 font-mono text-xs">/ FREELANCE FOR HIRE</span>
               </span>
-              <span className="text-[10px] text-zinc-400 font-mono uppercase tracking-[0.2em]">
-                SENIOR PORTFOLIO / 6+ YRS EXP
+              <span className="text-[10px] text-zinc-400 font-mono uppercase tracking-[0.15em]">
+                FRONTEND DESIGNER &amp; FULL-STACK ALL-ROUNDER
               </span>
             </div>
           </a>

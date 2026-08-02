@@ -3,12 +3,10 @@ import { ThemeProvider } from './context/ThemeContext';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { StickyCaseStudy } from './components/StickyCaseStudy';
-import { ScrollScrubSection } from './components/ScrollScrubSection';
-import { HorizontalScrollGallery } from './components/HorizontalScrollGallery';
+import { BrandDesignsShowcase } from './components/BrandDesignsShowcase';
 import { ArtExhibition } from './components/ArtExhibition';
 import { SkillsMatrix } from './components/SkillsMatrix';
 import { ExperienceTimeline } from './components/ExperienceTimeline';
-import { InteractivePlayground } from './components/InteractivePlayground';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { ImageGuideDrawer } from './components/ImageGuideDrawer';
@@ -38,23 +36,17 @@ export default function App() {
           {/* Sticky Case Study Spotlight: KZN Tech Horizon 2026 2nd Winner */}
           <StickyCaseStudy onSelectProject={(p) => setSelectedProject(p)} />
 
+          {/* Visual Brand Identity & Logo Systems Showcase */}
+          <BrandDesignsShowcase />
+
           {/* Herb Lubalin & Avant Garde Art Exhibition */}
           <ArtExhibition />
-
-          {/* Scroll-Scrubbed Animation Stage */}
-          <ScrollScrubSection />
-
-          {/* Horizontal Scroll Showcase Gallery */}
-          <HorizontalScrollGallery onSelectProject={(p) => setSelectedProject(p)} />
 
           {/* Categorized Skills Matrix */}
           <SkillsMatrix />
 
           {/* 6+ Years Experience & Cisco/TFG Timeline */}
           <ExperienceTimeline />
-
-          {/* Interactive Code & Design Playground */}
-          <InteractivePlayground />
 
           {/* Contact Section */}
           <ContactSection />

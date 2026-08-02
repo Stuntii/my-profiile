@@ -63,6 +63,29 @@ export interface LocalImageGuide {
   localPath: string;
 }
 
+export interface BrandDesignItem {
+  id: string;
+  title: string;
+  clientOrBrand: string;
+  category: 'logo-mark' | 'brand-identity' | 'design-system' | 'packaging' | 'typography';
+  year: string;
+  description: string;
+  imagePath: string;
+  fallbackImageUrl?: string;
+  palette: {
+    hex: string;
+    name: string;
+  }[];
+  typographyPairing: {
+    headingFont: string;
+    bodyFont: string;
+  };
+  deliverables: string[];
+  gridSpecs?: string;
+  clientQuote?: string;
+  featured?: boolean;
+}
+
 export interface ArtworkPiece {
   id: string;
   title: string;

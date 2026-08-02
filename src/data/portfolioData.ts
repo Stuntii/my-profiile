@@ -2,19 +2,19 @@ import { ProjectItem, SkillCategory, ExperienceItem, LocalImageGuide } from '../
 
 export const PERSONAL_INFO = {
   name: "Ndumiso Shoba",
-  alias: "Multi-Disciplinary Creator",
+  alias: "Frontend Designer & Full-Stack All-Rounder",
   yearsExperience: "6+",
-  headline: "Full-Stack Software Engineer × Visual Brand Designer & Digital Artist",
-  tagline: "KZN Tech Horizon 2026 2nd Place Winner. Bridging enterprise C# / ASP.NET Core backend power, React interfaces, relational databases, Cisco networking, and visual brand identities.",
-  bio: "With over 6 years of hands-on industry experience spanning high-scale enterprise software development, database administration, Cisco networking infrastructure, and brand identity design, I engineer cohesive digital products from first sketch to high-throughput cloud deployment.",
+  headline: "Frontend Designer & UI Specialist × Freelancer for Hire (Full-Stack All-Rounder)",
+  tagline: "Lead Graphic Designer for BrokeBoy_RichMind. Crafting high-fidelity UI/UX, 2D anime animation keyframes, bespoke brand systems & interactive React interfaces — backed by full-stack C# / ASP.NET Core and database logic.",
+  bio: "I am mainly a Frontend Designer & UI/UX Specialist available for freelance hire. As a complete all-rounder, I also build robust backend logic, C# ASP.NET Core APIs, relational databases (SQL Server & PostgreSQL), and Cisco networking infrastructure.",
   email: "designer.dev.professional@example.com",
-  location: "KwaZulu-Natal / Remote",
+  location: "KwaZulu-Natal / Remote • Freelance Available",
   award: "KZN Tech Horizon 2026 — 2nd Winner 🏆",
   stats: [
-    { label: "Years Industry Experience", value: "6+" },
-    { label: "Award Won", value: "KZN Tech 2026 (2nd)" },
-    { label: "Core Stacks Mastered", value: "C# / ASP.NET & React" },
-    { label: "Certifications Held", value: "Cisco Certified" }
+    { label: "Freelance Status", value: "Available for Hire" },
+    { label: "Primary Focus", value: "Frontend & UI Design" },
+    { label: "All-Rounder Tech", value: "React + C# ASP.NET & SQL" },
+    { label: "Award Won", value: "KZN Tech 2026 (2nd)" }
   ]
 };
 
@@ -352,54 +352,5 @@ export const LOCAL_IMAGE_MAPPING_GUIDE: LocalImageGuide[] = [
   }
 ];
 
-export const ARTWORK_EXHIBITION_PIECES: import('../types').ArtworkPiece[] = [
-  {
-    id: "art-1",
-    title: "AVANT GARDE LUBALIN STUDY I",
-    medium: "Constructivist Digital Typography & Vector Art",
-    year: "2026",
-    dimensions: "3840 x 2160 px",
-    imagePath: "/src/assets/images/avant_garde_art_1_1785684280826.jpg",
-    fallbackImageUrl: "https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=1200&q=80",
-    description: "Geometric homage to Herb Lubalin's ITC Avant Garde Gothic design system, featuring custom ligature angles, circular geometry, and bold visual contrast.",
-    tags: ["Avant Garde Gothic", "Herb Lubalin", "Typography", "Vector Art"],
-    featured: true
-  },
-  {
-    id: "art-2",
-    title: "OBSIDIAN SCULPTURE 04",
-    medium: "3D Digital Monolith & Atmospheric Rendering",
-    year: "2026",
-    dimensions: "4000 x 3000 px",
-    imagePath: "/src/assets/images/avant_garde_art_2_1785684293018.jpg",
-    fallbackImageUrl: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-    description: "Minimalist dark obsidian structure exploring metallic reflectivity, light falloff, and gallery lighting dynamics.",
-    tags: ["3D Render", "Obsidian", "Minimalism", "Digital Sculpture"],
-    featured: true
-  },
-  {
-    id: "art-3",
-    title: "AETHERIA BRAND TOKENS",
-    medium: "Design System Poster & Graphic Design",
-    year: "2025",
-    dimensions: "2400 x 3200 px",
-    imagePath: "/public/images/brand-system.jpg",
-    fallbackImageUrl: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-    description: "Exhibition study of visual identity design tokens, color palette hierarchy, and typography layout scaling.",
-    tags: ["Brand Identity", "Design Tokens", "Graphic Design"],
-    featured: false
-  },
-  {
-    id: "art-4",
-    title: "ABSTRACT GEOMETRY IN MOTION",
-    medium: "Digital Painting & Generative Canvas",
-    year: "2025",
-    dimensions: "3000 x 2000 px",
-    imagePath: "/public/images/digital-art-1.jpg",
-    fallbackImageUrl: "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=1200&q=80",
-    description: "Vibrant exploration of form, color temperature, and fluid organic strokes contrasting against rigid grid lines.",
-    tags: ["Digital Painting", "Abstract", "Generative Art"],
-    featured: false
-  }
-];
+export const ARTWORK_EXHIBITION_PIECES: import('../types').ArtworkPiece[] = [];
 

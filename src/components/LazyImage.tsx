@@ -5,6 +5,7 @@ interface LazyImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
   fallbackSrc?: string;
   alt: string;
   aspectRatio?: string;
+  objectFit?: 'object-cover' | 'object-contain' | 'object-fill' | 'object-none' | 'object-scale-down';
   className?: string;
   containerClassName?: string;
 }
@@ -14,6 +15,7 @@ export const LazyImage: React.FC<LazyImageProps> = ({
   fallbackSrc = '/images/avatar.svg',
   alt,
   aspectRatio = 'aspect-video',
+  objectFit = 'object-cover',
   className = '',
   containerClassName = '',
   ...props
@@ -35,10 +37,10 @@ export const LazyImage: React.FC<LazyImageProps> = ({
   const imageSource = hasError && fallbackSrc ? fallbackSrc : src;
 
   return (
-    <div className={`relative overflow-hidden bg-slate-200 dark:bg-slate-800/80 ${aspectRatio} ${containerClassName}`}>
+    <div className={`relative overflow-hidden ${aspectRatio} ${containerClassName}`}>
       {/* Skeleton Loading State */}
       {!isLoaded && (
-        <div className="absolute inset-0 animate-pulse bg-gradient-to-r from-slate-200 via-slate-300 to-slate-200 dark:from-slate-800 dark:via-slate-700 dark:to-slate-800" />
+        <div className="absolute inset-0 animate-pulse bg-zinc-800/80" />
       )}
 
       {/* Actual Lazy Loaded Image */}
@@ -48,7 +50,7 @@ export const LazyImage: React.FC<LazyImageProps> = ({
         loading="lazy"
         onLoad={handleLoad}
         onError={handleError}
-        className={`w-full h-full object-cover transition-opacity duration-500 ease-out ${
+        className={`w-full h-full ${objectFit} transition-opacity duration-300 ease-out ${
           isLoaded ? 'opacity-100' : 'opacity-0'
         } ${className}`}
         {...props}

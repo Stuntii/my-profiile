@@ -51,13 +51,14 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           <div className="p-6 sm:p-8 space-y-8">
             
             {/* Image Banner */}
-            <div className="rounded-sm overflow-hidden aspect-video border border-zinc-800">
+            <div className="rounded-sm overflow-hidden border border-zinc-800 bg-black flex items-center justify-center max-h-[60vh]">
               <LazyImage
                 src={project.localImagePath}
                 fallbackSrc={project.fallbackImageUrl}
                 alt={project.title}
-                aspectRatio="aspect-video"
-                className="w-full h-full object-cover"
+                aspectRatio="aspect-auto"
+                objectFit="object-contain"
+                className="max-h-[60vh] w-auto max-w-full"
               />
             </div>
 
@@ -134,8 +135,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           </div>
 
           {/* Footer */}
-          <div className="p-6 bg-zinc-950 border-t border-zinc-800 flex items-center justify-between text-[10px] font-mono">
-            <span className="text-zinc-500 uppercase tracking-wider">Asset: {project.localImagePath}</span>
+          <div className="p-6 bg-zinc-950 border-t border-zinc-800 flex items-center justify-end text-[10px] font-mono">
             <button
               onClick={onClose}
               className="px-6 py-2 rounded-sm bg-white text-black font-bold uppercase tracking-wider hover:bg-zinc-200 transition-colors"
